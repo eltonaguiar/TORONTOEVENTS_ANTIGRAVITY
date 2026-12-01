@@ -1,11 +1,146 @@
 {
-  "lastUpdated": "2026-11-30T21:04:36.246Z",
+  "lastUpdated": "2026-12-01T21:05:59.025Z",
   "totalPicks": 30,
   "stocks": [
     {
-      "symbol": "TSLA",
-      "name": "Tesla, Inc.",
-      "price": 413.73,
+      "symbol": "WKHS",
+      "name": "Workhorse Group, Inc.",
+      "price": 3.6,
+      "change": 0,
+      "changePercent": 0,
+      "rating": "STRONG BUY",
+      "timeframe": "3d",
+      "algorithm": "Technical Momentum",
+      "score": 100,
+      "risk": "High",
+      "stopLoss": 3.15,
+      "indicators": {
+        "rsi": 52.528087517300406,
+        "volZ": 3.1447104757880466,
+        "breakout": true,
+        "atr": 0.30285716908318655
+      },
+      "allAlgorithms": [
+        "Technical Momentum"
+      ],
+      "slippageSimulated": true,
+      "entryPrice": 3.6,
+      "simulatedEntryPrice": 3.708,
+      "pickedAt": "2026-12-01T21:05:59.025Z",
+      "pickHash": "e385a7b0440414debf86a998b22eb7a89cbbba52f4c5d8e6b3e8b369ab3c508d"
+    },
+    {
+      "symbol": "VZ",
+      "name": "Verizon Communications Inc.",
+      "price": 46.81,
+      "change": 0,
+      "changePercent": 0,
+      "rating": "BUY",
+      "timeframe": "3d",
+      "algorithm": "Alpha Predator",
+      "score": 80,
+      "risk": "Medium",
+      "stopLoss": 45.54,
+      "indicators": {
+        "rsi": 56.03865936159901,
+        "adx": 25,
+        "ao": 1.6909411935245302,
+        "atr": 0.6371427263532367
+      },
+      "allAlgorithms": [
+        "Alpha Predator"
+      ],
+      "slippageSimulated": true,
+      "entryPrice": 46.81,
+      "simulatedEntryPrice": 47.04405,
+      "pickedAt": "2026-12-01T21:05:59.025Z",
+      "pickHash": "8db6f946986224bd7bd5f910fb8dcbdbb28503f61492cbb9a4b39328758e8575"
+    },
+    {
+      "symbol": "DUK",
+      "name": "Duke Energy Corporation",
+      "price": 130.48,
+      "change": 0,
+      "changePercent": 0,
+      "rating": "BUY",
+      "timeframe": "3d",
+      "algorithm": "Alpha Predator",
+      "score": 80,
+      "risk": "Medium",
+      "stopLoss": 127.75,
+      "indicators": {
+        "rsi": 58.020780517112854,
+        "adx": 25,
+        "ao": 4.2154120501349865,
+        "atr": 1.3628578186035156
+      },
+      "allAlgorithms": [
+        "Alpha Predator"
+      ],
+      "slippageSimulated": true,
+      "entryPrice": 130.48,
+      "simulatedEntryPrice": 131.1324,
+      "pickedAt": "2026-12-01T21:05:59.025Z",
+      "pickHash": "80eb8a5d529e7c52489a0f755b5f6e72dd91ad13d37e64dbed4cf4a792ecb4ba"
+    },
+    {
+      "symbol": "SO",
+      "name": "The Southern Company",
+      "price": 94.1,
+      "change": 0,
+      "changePercent": 0,
+      "rating": "BUY",
+      "timeframe": "3d",
+      "algorithm": "Alpha Predator",
+      "score": 80,
+      "risk": "Medium",
+      "stopLoss": 91.76,
+      "indicators": {
+        "rsi": 52.307676657652245,
+        "adx": 25,
+        "ao": 1.6073538387522888,
+        "atr": 1.1707142421177454
+      },
+      "allAlgorithms": [
+        "Alpha Predator"
+      ],
+      "slippageSimulated": true,
+      "entryPrice": 94.1,
+      "simulatedEntryPrice": 94.57049999999998,
+      "pickedAt": "2026-12-01T21:05:59.025Z",
+      "pickHash": "9697a1831f85e0271cd5fd1f57ba03516c5f957c70a1b033302767851a23058f"
+    },
+    {
+      "symbol": "XLU",
+      "name": "State Street Utilities Select Sector SPDR ETF",
+      "price": 43.885,
+      "change": 0,
+      "changePercent": 0,
+      "rating": "BUY",
+      "timeframe": "3d",
+      "algorithm": "Alpha Predator",
+      "score": 80,
+      "risk": "Medium",
+      "stopLoss": 43.1,
+      "indicators": {
+        "rsi": 52.13203594950949,
+        "adx": 25,
+        "ao": 0.5392062467687282,
+        "atr": 0.39285687037876676
+      },
+      "allAlgorithms": [
+        "Alpha Predator"
+      ],
+      "slippageSimulated": true,
+      "entryPrice": 43.885,
+      "simulatedEntryPrice": 44.10442499999999,
+      "pickedAt": "2026-12-01T21:05:59.025Z",
+      "pickHash": "988bbe2f0a4f96918c0efe029ef4b5d6b7afe4443151472193ae2aa82687fc89"
+    },
+    {
+      "symbol": "META",
+      "name": "Meta Platforms, Inc.",
+      "price": 647.97,
       "change": 0,
       "changePercent": 0,
       "rating": "BUY",
@@ -13,26 +148,80 @@
       "algorithm": "Technical Momentum",
       "score": 70,
       "risk": "High",
-      "stopLoss": 389.79,
+      "stopLoss": 617.79,
       "indicators": {
-        "rsi": 61.32411490989141,
-        "volZ": 0.500232915498181,
+        "rsi": 51.49953486405345,
+        "volZ": -0.4886095642202507,
         "breakout": true,
-        "atr": 15.961427961077009
+        "atr": 20.119280133928573
       },
       "allAlgorithms": [
         "Technical Momentum"
       ],
       "slippageSimulated": true,
-      "entryPrice": 413.73,
-      "simulatedEntryPrice": 415.79864999999995,
-      "pickedAt": "2026-11-30T21:04:36.246Z",
-      "pickHash": "531ef21ee51ce5dfb91b918d37af84e0d7d20ba3610dce00af1b57146caefe33"
+      "entryPrice": 647.97,
+      "simulatedEntryPrice": 651.20985,
+      "pickedAt": "2026-12-01T21:05:59.025Z",
+      "pickHash": "8e0ffed3164a877d29fd27967945a1767ed89b868a7848fe4ae1a70c530a48de"
+    },
+    {
+      "symbol": "TSLA",
+      "name": "Tesla, Inc.",
+      "price": 424.46,
+      "change": 0,
+      "changePercent": 0,
+      "rating": "BUY",
+      "timeframe": "3d",
+      "algorithm": "Technical Momentum",
+      "score": 70,
+      "risk": "High",
+      "stopLoss": 400.31,
+      "indicators": {
+        "rsi": 63.41419435892004,
+        "volZ": -0.20199861267469224,
+        "breakout": true,
+        "atr": 16.100712367466517
+      },
+      "allAlgorithms": [
+        "Technical Momentum"
+      ],
+      "slippageSimulated": true,
+      "entryPrice": 424.46,
+      "simulatedEntryPrice": 426.5822999999999,
+      "pickedAt": "2026-12-01T21:05:59.025Z",
+      "pickHash": "f0820c79eabb8112af20be48bc4de10c0a3dddf936c4a8ecfa4eded94fb9de8a"
+    },
+    {
+      "symbol": "INTC",
+      "name": "Intel Corporation",
+      "price": 62.54,
+      "change": 0,
+      "changePercent": 0,
+      "rating": "BUY",
+      "timeframe": "3d",
+      "algorithm": "Technical Momentum",
+      "score": 70,
+      "risk": "High",
+      "stopLoss": 56.64,
+      "indicators": {
+        "rsi": 55.606406323880655,
+        "volZ": -0.8329127020214386,
+        "breakout": true,
+        "atr": 3.935000555855887
+      },
+      "allAlgorithms": [
+        "Technical Momentum"
+      ],
+      "slippageSimulated": true,
+      "entryPrice": 62.54,
+      "simulatedEntryPrice": 62.85269999999999,
+      "pickedAt": "2026-12-01T21:05:59.025Z",
+      "pickHash": "119d3818694f26ae7cbbcdbf30e3e712dbc07883ffc684a05c9f502a0f256e73"
     },
     {
       "symbol": "SNOW",
       "name": "Snowflake Inc.",
-      "price": 291.26,
+      "price": 300.05,
       "change": 0,
       "changePercent": 0,
       "rating": "BUY",
@@ -40,82 +229,26 @@
       "algorithm": "Technical Momentum",
       "score": 70,
       "risk": "High",
-      "stopLoss": 272.79,
+      "stopLoss": 281.64,
       "indicators": {
-        "rsi": 50.052917259047476,
-        "volZ": 2.3516642211408527,
+        "rsi": 51.82474721408477,
+        "volZ": 1.7841008738023982,
         "breakout": false,
-        "atr": 12.310855320521764
+        "atr": 12.274637494768415
       },
       "allAlgorithms": [
         "Technical Momentum"
       ],
       "slippageSimulated": true,
-      "entryPrice": 291.26,
-      "simulatedEntryPrice": 292.71629999999993,
-      "pickedAt": "2026-11-30T21:04:36.246Z",
-      "pickHash": "84de21a8d909af771caafdf5944cc4a8146632b9e49922e8d3b22292d35fa110"
+      "entryPrice": 300.05,
+      "simulatedEntryPrice": 301.55025,
+      "pickedAt": "2026-12-01T21:05:59.025Z",
+      "pickHash": "5c852eda2433bf816b0aa5e3c51f96fd6733378749f808ccbe9cdd34f4d23435"
     },
     {
-      "symbol": "CL",
-      "name": "Colgate-Palmolive Company",
-      "price": 98.69,
-      "change": 0,
-      "changePercent": 0,
-      "rating": "BUY",
-      "timeframe": "3m",
-      "algorithm": "CAN SLIM",
-      "score": 70,
-      "risk": "Medium",
-      "stopLoss": 95.59,
-      "indicators": {
-        "rsRating": 57,
-        "rsi": 52.873565906337845,
-        "stage2": true,
-        "volZ": -1.0554687802280733,
-        "atr": 1.5517850603376115
-      },
-      "allAlgorithms": [
-        "CAN SLIM"
-      ],
-      "slippageSimulated": true,
-      "entryPrice": 98.69,
-      "simulatedEntryPrice": 99.18345,
-      "pickedAt": "2026-11-30T21:04:36.246Z",
-      "pickHash": "0c192c5dbbe98181f8a716c5b100cef27f07fdd296132dd11e0f226b48f3e5d9"
-    },
-    {
-      "symbol": "XLP",
-      "name": "State Street Consumer Staples Select Sector SPDR ETF",
-      "price": 91.16,
-      "change": 0,
-      "changePercent": 0,
-      "rating": "BUY",
-      "timeframe": "3m",
-      "algorithm": "CAN SLIM",
-      "score": 70,
-      "risk": "Medium",
-      "stopLoss": 89.16,
-      "indicators": {
-        "rsRating": 55,
-        "rsi": 51.38748402374288,
-        "stage2": true,
-        "volZ": -0.5579394495685737,
-        "atr": 0.9978501456124442
-      },
-      "allAlgorithms": [
-        "CAN SLIM"
-      ],
-      "slippageSimulated": true,
-      "entryPrice": 91.16,
-      "simulatedEntryPrice": 91.6158,
-      "pickedAt": "2026-11-30T21:04:36.246Z",
-      "pickHash": "13c8dcb3772bc60be93082edf657cc6c0fd6c255bf5a3d02bb93693b9dd88dc3"
-    },
-    {
-      "symbol": "RIOT",
-      "name": "Riot Platforms, Inc.",
-      "price": 18.83,
+      "symbol": "PLTR",
+      "name": "Palantir Technologies Inc.",
+      "price": 180.55,
       "change": 0,
       "changePercent": 0,
       "rating": "BUY",
@@ -123,26 +256,26 @@
       "algorithm": "Technical Momentum",
       "score": 70,
       "risk": "High",
-      "stopLoss": 17.13,
+      "stopLoss": 169.35,
       "indicators": {
-        "rsi": 56.310678413078115,
-        "volZ": -0.6951826445361323,
+        "rsi": 57.58437868804358,
+        "volZ": 0.03931165543391377,
         "breakout": true,
-        "atr": 1.1310714994158064
+        "atr": 7.4657135009765625
       },
       "allAlgorithms": [
         "Technical Momentum"
       ],
       "slippageSimulated": true,
-      "entryPrice": 18.83,
-      "simulatedEntryPrice": 18.924149999999997,
-      "pickedAt": "2026-11-30T21:04:36.246Z",
-      "pickHash": "c668952f094870e55cdc4562142e8bb00bd0b431fcc0d0f40c64fe2905622bcf"
+      "entryPrice": 180.55,
+      "simulatedEntryPrice": 181.45274999999998,
+      "pickedAt": "2026-12-01T21:05:59.025Z",
+      "pickHash": "b720e530b6432293d3ec60e05e50fd9514b7ea5687fac295fcc724372547f84c"
     },
     {
-      "symbol": "OCGN",
-      "name": "Ocugen, Inc.",
-      "price": 0.737,
+      "symbol": "AAL",
+      "name": "American Airlines Group Inc.",
+      "price": 12.59,
       "change": 0,
       "changePercent": 0,
       "rating": "BUY",
@@ -150,51 +283,26 @@
       "algorithm": "Technical Momentum",
       "score": 70,
       "risk": "High",
-      "stopLoss": 0.64,
+      "stopLoss": 11.93,
       "indicators": {
-        "rsi": 28.498356190307575,
-        "volZ": 3.1968904859472773,
+        "rsi": 31.18813365314456,
+        "volZ": 2.1902162926414928,
         "breakout": false,
-        "atr": 0.061771431139537265
+        "atr": 0.44190733773367746
       },
       "allAlgorithms": [
         "Technical Momentum"
       ],
       "slippageSimulated": true,
-      "entryPrice": 0.737,
-      "simulatedEntryPrice": 0.7591100000000001,
-      "pickedAt": "2026-11-30T21:04:36.246Z",
-      "pickHash": "2b52dd184f00e4e48db283e92501d413968818f342fb1599efd3f7710854446d"
+      "entryPrice": 12.59,
+      "simulatedEntryPrice": 12.652949999999999,
+      "pickedAt": "2026-12-01T21:05:59.025Z",
+      "pickHash": "f8a3c00c25d857e8005eef06503a3ac79977a33d9b0bcbf8b60efe0aeccae94d"
     },
     {
-      "symbol": "GEVO",
-      "name": "Gevo, Inc.",
-      "price": 1.68,
-      "change": 0,
-      "changePercent": 0,
-      "rating": "BUY",
-      "timeframe": "24h",
-      "algorithm": "Penny Sniper",
-      "score": 70,
-      "risk": "Very High",
-      "stopLoss": 1.34,
-      "indicators": {
-        "volZ": -0.19721095139880135,
-        "relVol": 0.06420067986663507
-      },
-      "allAlgorithms": [
-        "Penny Sniper"
-      ],
-      "slippageSimulated": true,
-      "entryPrice": 1.68,
-      "simulatedEntryPrice": 1.7304,
-      "pickedAt": "2026-11-30T21:04:36.246Z",
-      "pickHash": "4e2023971dfcb85a1d55ff2c6c222bea5b00bde8eba58edacfb515744d9266c8"
-    },
-    {
-      "symbol": "BB",
-      "name": "BlackBerry Limited",
-      "price": 9.55,
+      "symbol": "NCLH",
+      "name": "Norwegian Cruise Line Holdings Ltd.",
+      "price": 19.045,
       "change": 0,
       "changePercent": 0,
       "rating": "BUY",
@@ -202,27 +310,82 @@
       "algorithm": "Technical Momentum + 1",
       "score": 70,
       "risk": "High",
-      "stopLoss": 8.84,
+      "stopLoss": 18.01,
       "indicators": {
-        "rsi": 53.626372635961985,
-        "volZ": -0.3315818588867675,
+        "rsi": 53.70755257170864,
+        "volZ": 1.3339545344937205,
         "breakout": true,
-        "atr": 0.4756856645856585
+        "atr": 0.6910714421953473
       },
       "allAlgorithms": [
-        "CAN SLIM",
+        "Technical Momentum",
+        "Composite Rating"
+      ],
+      "slippageSimulated": true,
+      "entryPrice": 19.045,
+      "simulatedEntryPrice": 19.140225,
+      "pickedAt": "2026-12-01T21:05:59.025Z",
+      "pickHash": "7af9420cdec18170c8338fe9390061adf8b74a3b87ba734fe5760776726358d6"
+    },
+    {
+      "symbol": "XLP",
+      "name": "State Street Consumer Staples Select Sector SPDR ETF",
+      "price": 90.53,
+      "change": 0,
+      "changePercent": 0,
+      "rating": "BUY",
+      "timeframe": "3m",
+      "algorithm": "CAN SLIM",
+      "score": 70,
+      "risk": "Medium",
+      "stopLoss": 88.5,
+      "indicators": {
+        "rsRating": 55,
+        "rsi": 47.55381633914521,
+        "stage2": true,
+        "volZ": -0.22086877407024022,
+        "atr": 1.012857164655413
+      },
+      "allAlgorithms": [
+        "CAN SLIM"
+      ],
+      "slippageSimulated": true,
+      "entryPrice": 90.53,
+      "simulatedEntryPrice": 90.98264999999999,
+      "pickedAt": "2026-12-01T21:05:59.025Z",
+      "pickHash": "9efead5540be481f5b330058622bc900014ddd9345580d87f1ccde170d9a869c"
+    },
+    {
+      "symbol": "RIOT",
+      "name": "Riot Platforms, Inc.",
+      "price": 19.89,
+      "change": 0,
+      "changePercent": 0,
+      "rating": "BUY",
+      "timeframe": "3d",
+      "algorithm": "Technical Momentum",
+      "score": 70,
+      "risk": "High",
+      "stopLoss": 18.17,
+      "indicators": {
+        "rsi": 59.13218539579402,
+        "volZ": -0.4608936189281216,
+        "breakout": true,
+        "atr": 1.145714351109096
+      },
+      "allAlgorithms": [
         "Technical Momentum"
       ],
       "slippageSimulated": true,
-      "entryPrice": 9.55,
-      "simulatedEntryPrice": 9.6455,
-      "pickedAt": "2026-11-30T21:04:36.246Z",
-      "pickHash": "d40330a106b1c41eb6a8a3e2e7ef8e4ef85d11f384c63a700f2c1ce6cfe8085c"
+      "entryPrice": 19.89,
+      "simulatedEntryPrice": 19.989449999999998,
+      "pickedAt": "2026-12-01T21:05:59.025Z",
+      "pickHash": "036083de08c6dfdee32babe2562021ae83306ec080eef6f69d42025b09d51249"
     },
     {
-      "symbol": "EQIX",
-      "name": "Equinix, Inc.",
-      "price": 983.3,
+      "symbol": "OCGN",
+      "name": "Ocugen, Inc.",
+      "price": 0.7493,
       "change": 0,
       "changePercent": 0,
       "rating": "BUY",
@@ -230,361 +393,357 @@
       "algorithm": "Technical Momentum",
       "score": 70,
       "risk": "High",
-      "stopLoss": 948.4,
+      "stopLoss": 0.66,
       "indicators": {
-        "rsi": 31.812632892517613,
-        "volZ": 3.315384565124764,
+        "rsi": 31.32328622240928,
+        "volZ": 2.150413940535313,
         "breakout": false,
-        "atr": 23.265027727399552
+        "atr": 0.060929285628455024
       },
       "allAlgorithms": [
         "Technical Momentum"
       ],
       "slippageSimulated": true,
-      "entryPrice": 983.3,
-      "simulatedEntryPrice": 988.2164999999999,
-      "pickedAt": "2026-11-30T21:04:36.246Z",
-      "pickHash": "e801e22211c310ebe23e978035d8734c464ce0dce18619da7ed7075e343f386b"
+      "entryPrice": 0.7493,
+      "simulatedEntryPrice": 0.771779,
+      "pickedAt": "2026-12-01T21:05:59.025Z",
+      "pickHash": "84e9c9f0b647e96292624519fb28d0fe2f71f57832e335ec042940f0436eab3b"
     },
     {
-      "symbol": "AAPL",
-      "name": "Apple Inc.",
-      "price": 354,
-      "change": 0,
-      "changePercent": 0,
-      "rating": "BUY",
-      "timeframe": "3m",
-      "algorithm": "CAN SLIM",
-      "score": 60,
-      "risk": "Medium",
-      "stopLoss": 343.69,
-      "indicators": {
-        "rsRating": 58,
-        "rsi": 53.540104340741976,
-        "stage2": true,
-        "volZ": 0.12825662866414983,
-        "atr": 5.154998779296875
-      },
-      "allAlgorithms": [
-        "CAN SLIM"
-      ],
-      "slippageSimulated": true,
-      "entryPrice": 354,
-      "simulatedEntryPrice": 355.77,
-      "pickedAt": "2026-11-30T21:04:36.246Z",
-      "pickHash": "12132955c21e9564ca09ffe9a6348b946f0bc9642a58f1bb56872a08c652273a"
-    },
-    {
-      "symbol": "AMZN",
-      "name": "Amazon.com, Inc.",
-      "price": 258.74,
-      "change": 0,
-      "changePercent": 0,
-      "rating": "BUY",
-      "timeframe": "3m",
-      "algorithm": "CAN SLIM",
-      "score": 60,
-      "risk": "Medium",
-      "stopLoss": 243.65,
-      "indicators": {
-        "rsRating": 52,
-        "rsi": 45.14522360698109,
-        "stage2": true,
-        "volZ": -0.5556135743748281,
-        "atr": 7.544281005859375
-      },
-      "allAlgorithms": [
-        "CAN SLIM"
-      ],
-      "slippageSimulated": true,
-      "entryPrice": 258.74,
-      "simulatedEntryPrice": 260.03369999999995,
-      "pickedAt": "2026-11-30T21:04:36.246Z",
-      "pickHash": "cb22b2bb3d5799066ddf63e73abbc8895fe6b2987004c69314d956559f90a0e9"
-    },
-    {
-      "symbol": "PYPL",
-      "name": "PayPal Holdings, Inc.",
-      "price": 59.16,
-      "change": 0,
-      "changePercent": 0,
-      "rating": "BUY",
-      "timeframe": "3m",
-      "algorithm": "CAN SLIM",
-      "score": 60,
-      "risk": "Medium",
-      "stopLoss": 56.2,
-      "indicators": {
-        "rsRating": 57,
-        "rsi": 47.21701216838491,
-        "stage2": true,
-        "volZ": 0.02794892759471797,
-        "atr": 1.4821425846644811
-      },
-      "allAlgorithms": [
-        "CAN SLIM"
-      ],
-      "slippageSimulated": true,
-      "entryPrice": 59.16,
-      "simulatedEntryPrice": 59.45579999999999,
-      "pickedAt": "2026-11-30T21:04:36.246Z",
-      "pickHash": "1aee904964cb28df44c4430bc39256372ec54f8de5dc95834e178b3e0d678fc9"
-    },
-    {
-      "symbol": "V",
-      "name": "Visa Inc.",
-      "price": 429.09,
-      "change": 0,
-      "changePercent": 0,
-      "rating": "BUY",
-      "timeframe": "3m",
-      "algorithm": "CAN SLIM",
-      "score": 60,
-      "risk": "Medium",
-      "stopLoss": 415.68,
-      "indicators": {
-        "rsRating": 63,
-        "rsi": 55.13104985398735,
-        "stage2": true,
-        "volZ": -0.6912562212990411,
-        "atr": 6.705714634486607
-      },
-      "allAlgorithms": [
-        "CAN SLIM"
-      ],
-      "slippageSimulated": true,
-      "entryPrice": 429.09,
-      "simulatedEntryPrice": 431.23544999999996,
-      "pickedAt": "2026-11-30T21:04:36.246Z",
-      "pickHash": "53f7ae05dd11fdaae1749b28766dbdbb972dc21a5fb51d3d192183323ece22f6"
-    },
-    {
-      "symbol": "MA",
-      "name": "Mastercard Incorporated",
-      "price": 665.07,
-      "change": 0,
-      "changePercent": 0,
-      "rating": "BUY",
-      "timeframe": "3m",
-      "algorithm": "CAN SLIM",
-      "score": 60,
-      "risk": "Medium",
-      "stopLoss": 643.69,
-      "indicators": {
-        "rsRating": 62,
-        "rsi": 54.5597824518884,
-        "stage2": true,
-        "volZ": -0.7037001299870385,
-        "atr": 10.689283098493304
-      },
-      "allAlgorithms": [
-        "CAN SLIM"
-      ],
-      "slippageSimulated": true,
-      "entryPrice": 665.07,
-      "simulatedEntryPrice": 668.39535,
-      "pickedAt": "2026-11-30T21:04:36.246Z",
-      "pickHash": "6619fef9db1740b2423a54e4dd609e5c0f9f5235ee07f123ac5f42adc64f81e3"
-    },
-    {
-      "symbol": "ABBV",
-      "name": "AbbVie Inc.",
-      "price": 290.97,
-      "change": 0,
-      "changePercent": 0,
-      "rating": "BUY",
-      "timeframe": "3m",
-      "algorithm": "CAN SLIM",
-      "score": 60,
-      "risk": "Medium",
-      "stopLoss": 281.94,
-      "indicators": {
-        "rsRating": 62,
-        "rsi": 47.111347200561774,
-        "stage2": true,
-        "volZ": -0.2654706717997767,
-        "atr": 4.512858799525669
-      },
-      "allAlgorithms": [
-        "CAN SLIM"
-      ],
-      "slippageSimulated": true,
-      "entryPrice": 290.97,
-      "simulatedEntryPrice": 292.42485,
-      "pickedAt": "2026-11-30T21:04:36.246Z",
-      "pickHash": "739d5a5d017bf94d9c5896c7c1064b036873e78687edb892f6c81b1a0e59f10f"
-    },
-    {
-      "symbol": "BMY",
-      "name": "Bristol-Myers Squibb Company",
-      "price": 62.14,
-      "change": 0,
-      "changePercent": 0,
-      "rating": "BUY",
-      "timeframe": "3m",
-      "algorithm": "CAN SLIM",
-      "score": 60,
-      "risk": "Medium",
-      "stopLoss": 59.45,
-      "indicators": {
-        "rsRating": 55,
-        "rsi": 50,
-        "stage2": true,
-        "volZ": -1.1027298612510108,
-        "atr": 1.3435712541852678
-      },
-      "allAlgorithms": [
-        "CAN SLIM"
-      ],
-      "slippageSimulated": true,
-      "entryPrice": 62.14,
-      "simulatedEntryPrice": 62.45069999999999,
-      "pickedAt": "2026-11-30T21:04:36.246Z",
-      "pickHash": "5f9e540556136aaa534eb0d8b6150405c420390a7d871df110b7cb24be6a3a11"
-    },
-    {
-      "symbol": "LLY",
-      "name": "Eli Lilly and Company",
-      "price": 1394.04,
-      "change": 0,
-      "changePercent": 0,
-      "rating": "BUY",
-      "timeframe": "3m",
-      "algorithm": "CAN SLIM",
-      "score": 60,
-      "risk": "Medium",
-      "stopLoss": 1344.53,
-      "indicators": {
-        "rsRating": 63,
-        "rsi": 46.031134593764634,
-        "stage2": true,
-        "volZ": -1.2439580226423221,
-        "atr": 24.753574916294642
-      },
-      "allAlgorithms": [
-        "CAN SLIM"
-      ],
-      "slippageSimulated": true,
-      "entryPrice": 1394.04,
-      "simulatedEntryPrice": 1401.0101999999997,
-      "pickedAt": "2026-11-30T21:04:36.246Z",
-      "pickHash": "ad55b33db92128e096e47efdf13caf917a98006eb8da8d8b91365219b22be88a"
-    },
-    {
-      "symbol": "COP",
-      "name": "ConocoPhillips",
-      "price": 138.48,
-      "change": 0,
-      "changePercent": 0,
-      "rating": "BUY",
-      "timeframe": "3m",
-      "algorithm": "CAN SLIM",
-      "score": 60,
-      "risk": "Medium",
-      "stopLoss": 133.13,
-      "indicators": {
-        "rsRating": 62,
-        "rsi": 57.25659792385404,
-        "stage2": true,
-        "volZ": -1.4537459358758846,
-        "atr": 2.676428658621652
-      },
-      "allAlgorithms": [
-        "CAN SLIM"
-      ],
-      "slippageSimulated": true,
-      "entryPrice": 138.48,
-      "simulatedEntryPrice": 139.17239999999998,
-      "pickedAt": "2026-11-30T21:04:36.246Z",
-      "pickHash": "281718af02d35a5a04d8bb8f3af8ebb1c821752bf43e93262c3a9546c07c47bc"
-    },
-    {
-      "symbol": "EOG",
-      "name": "EOG Resources, Inc.",
-      "price": 151.5,
-      "change": 0,
-      "changePercent": 0,
-      "rating": "BUY",
-      "timeframe": "3m",
-      "algorithm": "CAN SLIM",
-      "score": 60,
-      "risk": "Medium",
-      "stopLoss": 146.28,
-      "indicators": {
-        "rsRating": 58,
-        "rsi": 55.28764076126721,
-        "stage2": true,
-        "volZ": -0.7340910041305937,
-        "atr": 2.609288896833147
-      },
-      "allAlgorithms": [
-        "CAN SLIM"
-      ],
-      "slippageSimulated": true,
-      "entryPrice": 151.5,
-      "simulatedEntryPrice": 152.2575,
-      "pickedAt": "2026-11-30T21:04:36.246Z",
-      "pickHash": "e780dc1be8415e33655ab12f466a114b40b9455dd1c2aeea560d034cf452153e"
-    },
-    {
-      "symbol": "TGT",
-      "name": "Target Corporation",
-      "price": 170.95,
-      "change": 0,
-      "changePercent": 0,
-      "rating": "BUY",
-      "timeframe": "3m",
-      "algorithm": "CAN SLIM",
-      "score": 60,
-      "risk": "Medium",
-      "stopLoss": 163.36,
-      "indicators": {
-        "rsRating": 70,
-        "rsi": 57.38088579460987,
-        "stage2": true,
-        "volZ": -0.31744948188042665,
-        "atr": 3.7964281354631697
-      },
-      "allAlgorithms": [
-        "CAN SLIM"
-      ],
-      "slippageSimulated": true,
-      "entryPrice": 170.95,
-      "simulatedEntryPrice": 171.80474999999998,
-      "pickedAt": "2026-11-30T21:04:36.246Z",
-      "pickHash": "489ddf7fdbd994e963e119f38c370b00d68db8a901931d68bbd52268d4bb59dd"
-    },
-    {
-      "symbol": "LOW",
-      "name": "Lowe's Companies, Inc.",
-      "price": 236.7,
+      "symbol": "GEVO",
+      "name": "Gevo, Inc.",
+      "price": 1.73,
       "change": 0,
       "changePercent": 0,
       "rating": "BUY",
       "timeframe": "24h",
-      "algorithm": "Technical Momentum",
-      "score": 60,
-      "risk": "High",
-      "stopLoss": 229.43,
+      "algorithm": "Penny Sniper",
+      "score": 70,
+      "risk": "Very High",
+      "stopLoss": 1.38,
       "indicators": {
-        "rsi": 56.44257026636229,
-        "volZ": -0.8996978204481564,
-        "breakout": true,
-        "atr": 4.844285147530692
+        "volZ": -0.3557690318485979,
+        "relVol": 0.06110652432177896
+      },
+      "allAlgorithms": [
+        "Penny Sniper"
+      ],
+      "slippageSimulated": true,
+      "entryPrice": 1.73,
+      "simulatedEntryPrice": 1.7819,
+      "pickedAt": "2026-12-01T21:05:59.025Z",
+      "pickHash": "a1f13dc2c9fd7da322ce19cb83bb4c8064084797ed9a59f27ef565b0f95e4558"
+    },
+    {
+      "symbol": "FCEL",
+      "name": "FuelCell Energy, Inc.",
+      "price": 10.365,
+      "change": 0,
+      "changePercent": 0,
+      "rating": "BUY",
+      "timeframe": "3d",
+      "algorithm": "Technical Momentum",
+      "score": 70,
+      "risk": "High",
+      "stopLoss": 9.06,
+      "indicators": {
+        "rsi": 50.42649290941003,
+        "volZ": 2.91017885948229,
+        "breakout": false,
+        "atr": 0.8675000667572021
       },
       "allAlgorithms": [
         "Technical Momentum"
       ],
       "slippageSimulated": true,
-      "entryPrice": 236.7,
-      "simulatedEntryPrice": 237.88349999999997,
-      "pickedAt": "2026-11-30T21:04:36.246Z",
-      "pickHash": "3694ef5b841f13dc20d3e233ed6bcdae6c08b37ebf913da44567a45c66b35d50"
+      "entryPrice": 10.365,
+      "simulatedEntryPrice": 10.416825,
+      "pickedAt": "2026-12-01T21:05:59.025Z",
+      "pickHash": "eefef9e2f283aa0e28ed74aad88ebd99e462626eea06215acb74fcce6227de40"
+    },
+    {
+      "symbol": "BB",
+      "name": "BlackBerry Limited",
+      "price": 10.045,
+      "change": 0,
+      "changePercent": 0,
+      "rating": "BUY",
+      "timeframe": "3d",
+      "algorithm": "Technical Momentum + 1",
+      "score": 70,
+      "risk": "High",
+      "stopLoss": 9.32,
+      "indicators": {
+        "rsi": 59.11379360682881,
+        "volZ": 0.13550156745547826,
+        "breakout": true,
+        "atr": 0.481785637991769
+      },
+      "allAlgorithms": [
+        "CAN SLIM",
+        "Technical Momentum"
+      ],
+      "slippageSimulated": true,
+      "entryPrice": 10.045,
+      "simulatedEntryPrice": 10.095225,
+      "pickedAt": "2026-12-01T21:05:59.025Z",
+      "pickHash": "d6d6fde5f863ea8fea2df82144496a763476ee9b0d8e4262a4969565196cd983"
+    },
+    {
+      "symbol": "HUT",
+      "name": "Hut 8 Corp.",
+      "price": 64.92,
+      "change": 0,
+      "changePercent": 0,
+      "rating": "BUY",
+      "timeframe": "3d",
+      "algorithm": "Technical Momentum",
+      "score": 70,
+      "risk": "High",
+      "stopLoss": 56.84,
+      "indicators": {
+        "rsi": 57.493563661232066,
+        "volZ": 0.2773827708710978,
+        "breakout": true,
+        "atr": 5.386213302612305
+      },
+      "allAlgorithms": [
+        "Technical Momentum"
+      ],
+      "slippageSimulated": true,
+      "entryPrice": 64.92,
+      "simulatedEntryPrice": 65.24459999999999,
+      "pickedAt": "2026-12-01T21:05:59.025Z",
+      "pickHash": "fbce1653a4204011ba8a1626df393aa717a14572fe37c945034146bbc3eb6565"
+    },
+    {
+      "symbol": "AMZN",
+      "name": "Amazon.com, Inc.",
+      "price": 262.48,
+      "change": 0,
+      "changePercent": 0,
+      "rating": "BUY",
+      "timeframe": "3m",
+      "algorithm": "CAN SLIM",
+      "score": 60,
+      "risk": "Medium",
+      "stopLoss": 246.45,
+      "indicators": {
+        "rsRating": 53,
+        "rsi": 45.01486168622476,
+        "stage2": true,
+        "volZ": 0.3504664491799905,
+        "atr": 8.015712193080358
+      },
+      "allAlgorithms": [
+        "CAN SLIM"
+      ],
+      "slippageSimulated": true,
+      "entryPrice": 262.48,
+      "simulatedEntryPrice": 263.7924,
+      "pickedAt": "2026-12-01T21:05:59.025Z",
+      "pickHash": "67d524fceb401292a273eb9f019ced786df86199b7db350597696e201bc7a6d8"
+    },
+    {
+      "symbol": "PYPL",
+      "name": "PayPal Holdings, Inc.",
+      "price": 59.64,
+      "change": 0,
+      "changePercent": 0,
+      "rating": "BUY",
+      "timeframe": "3m",
+      "algorithm": "CAN SLIM",
+      "score": 60,
+      "risk": "Medium",
+      "stopLoss": 56.78,
+      "indicators": {
+        "rsRating": 57,
+        "rsi": 52.82894994413475,
+        "stage2": true,
+        "volZ": -0.794341016533203,
+        "atr": 1.429999760219029
+      },
+      "allAlgorithms": [
+        "CAN SLIM"
+      ],
+      "slippageSimulated": true,
+      "entryPrice": 59.64,
+      "simulatedEntryPrice": 59.938199999999995,
+      "pickedAt": "2026-12-01T21:05:59.025Z",
+      "pickHash": "3a9bf39c5aca95af49571d7eb49e049e8b75c8437f3ccfabda91b68df03e5db9"
+    },
+    {
+      "symbol": "V",
+      "name": "Visa Inc.",
+      "price": 425.19,
+      "change": 0,
+      "changePercent": 0,
+      "rating": "BUY",
+      "timeframe": "3m",
+      "algorithm": "CAN SLIM",
+      "score": 60,
+      "risk": "Medium",
+      "stopLoss": 411.7,
+      "indicators": {
+        "rsRating": 62,
+        "rsi": 51.55121370010358,
+        "stage2": true,
+        "volZ": -0.86004122075189,
+        "atr": 6.745001656668527
+      },
+      "allAlgorithms": [
+        "CAN SLIM"
+      ],
+      "slippageSimulated": true,
+      "entryPrice": 425.19,
+      "simulatedEntryPrice": 427.31594999999993,
+      "pickedAt": "2026-12-01T21:05:59.025Z",
+      "pickHash": "b75ab08674fd03e4dcd6e9371dc390918c23d46026ad1acf52d509a26c844ef3"
+    },
+    {
+      "symbol": "MA",
+      "name": "Mastercard Incorporated",
+      "price": 661.91,
+      "change": 0,
+      "changePercent": 0,
+      "rating": "BUY",
+      "timeframe": "3m",
+      "algorithm": "CAN SLIM",
+      "score": 60,
+      "risk": "Medium",
+      "stopLoss": 641.1,
+      "indicators": {
+        "rsRating": 62,
+        "rsi": 51.50975949745522,
+        "stage2": true,
+        "volZ": -1.288040768157594,
+        "atr": 10.404998779296875
+      },
+      "allAlgorithms": [
+        "CAN SLIM"
+      ],
+      "slippageSimulated": true,
+      "entryPrice": 661.91,
+      "simulatedEntryPrice": 665.2195499999999,
+      "pickedAt": "2026-12-01T21:05:59.025Z",
+      "pickHash": "a813098b0362a0e6af814b319584b58ab62d052770a259a9194e3cfa8be66dd5"
+    },
+    {
+      "symbol": "BMY",
+      "name": "Bristol-Myers Squibb Company",
+      "price": 61.66,
+      "change": 0,
+      "changePercent": 0,
+      "rating": "BUY",
+      "timeframe": "3m",
+      "algorithm": "CAN SLIM",
+      "score": 60,
+      "risk": "Medium",
+      "stopLoss": 59.08,
+      "indicators": {
+        "rsRating": 54,
+        "rsi": 45.61538953611548,
+        "stage2": true,
+        "volZ": -1.306050225620724,
+        "atr": 1.2875001089913505
+      },
+      "allAlgorithms": [
+        "CAN SLIM"
+      ],
+      "slippageSimulated": true,
+      "entryPrice": 61.66,
+      "simulatedEntryPrice": 61.96829999999999,
+      "pickedAt": "2026-12-01T21:05:59.025Z",
+      "pickHash": "eab27d9eed8dca9817822596765537a3806b8ae263c53d417d84daaa33382940"
+    },
+    {
+      "symbol": "COP",
+      "name": "ConocoPhillips",
+      "price": 139.96,
+      "change": 0,
+      "changePercent": 0,
+      "rating": "BUY",
+      "timeframe": "3m",
+      "algorithm": "CAN SLIM",
+      "score": 60,
+      "risk": "Medium",
+      "stopLoss": 135.03,
+      "indicators": {
+        "rsRating": 61,
+        "rsi": 57.80637641718906,
+        "stage2": true,
+        "volZ": -1.4488015314100382,
+        "atr": 2.462857927594866
+      },
+      "allAlgorithms": [
+        "CAN SLIM"
+      ],
+      "slippageSimulated": true,
+      "entryPrice": 139.96,
+      "simulatedEntryPrice": 140.6598,
+      "pickedAt": "2026-12-01T21:05:59.025Z",
+      "pickHash": "9a9798eaec2ce7d896ebcffe9c27e8c7cf2d5dc0418946904f68ab23d499ce81"
+    },
+    {
+      "symbol": "EOG",
+      "name": "EOG Resources, Inc.",
+      "price": 152.66,
+      "change": 0,
+      "changePercent": 0,
+      "rating": "BUY",
+      "timeframe": "3m",
+      "algorithm": "CAN SLIM",
+      "score": 60,
+      "risk": "Medium",
+      "stopLoss": 148.11,
+      "indicators": {
+        "rsRating": 58,
+        "rsi": 52.12100301516927,
+        "stage2": true,
+        "volZ": -1.5562670377369134,
+        "atr": 2.274289812360491
+      },
+      "allAlgorithms": [
+        "CAN SLIM"
+      ],
+      "slippageSimulated": true,
+      "entryPrice": 152.66,
+      "simulatedEntryPrice": 153.42329999999998,
+      "pickedAt": "2026-12-01T21:05:59.025Z",
+      "pickHash": "ace662f20117cc7583fae1a6409aa5fd3429015038f04dfd2c2c8dd3cd70e793"
+    },
+    {
+      "symbol": "TGT",
+      "name": "Target Corporation",
+      "price": 171.29,
+      "change": 0,
+      "changePercent": 0,
+      "rating": "BUY",
+      "timeframe": "3m",
+      "algorithm": "CAN SLIM",
+      "score": 60,
+      "risk": "Medium",
+      "stopLoss": 164.42,
+      "indicators": {
+        "rsRating": 70,
+        "rsi": 65.6672114919078,
+        "stage2": true,
+        "volZ": -1.0422438689440394,
+        "atr": 3.4347926548549106
+      },
+      "allAlgorithms": [
+        "CAN SLIM"
+      ],
+      "slippageSimulated": true,
+      "entryPrice": 171.29,
+      "simulatedEntryPrice": 172.14645,
+      "pickedAt": "2026-12-01T21:05:59.025Z",
+      "pickHash": "8c73af75dd7d30162ab05d50e327fb45dd56f842302affdb7283158d7571dda7"
     },
     {
       "symbol": "SBUX",
       "name": "Starbucks Corporation",
-      "price": 109.26,
+      "price": 109.47,
       "change": 0,
       "changePercent": 0,
       "rating": "BUY",
@@ -592,27 +751,27 @@
       "algorithm": "CAN SLIM",
       "score": 60,
       "risk": "Medium",
-      "stopLoss": 104.99,
+      "stopLoss": 105.41,
       "indicators": {
         "rsRating": 57,
-        "rsi": 49.5766691272598,
+        "rsi": 48.85497239077339,
         "stage2": true,
-        "volZ": 0.48812831606767826,
-        "atr": 2.1350005013602122
+        "volZ": -0.2038689050601964,
+        "atr": 2.030000959123884
       },
       "allAlgorithms": [
         "CAN SLIM"
       ],
       "slippageSimulated": true,
-      "entryPrice": 109.26,
-      "simulatedEntryPrice": 109.8063,
-      "pickedAt": "2026-11-30T21:04:36.246Z",
-      "pickHash": "3dc46182aa4d48a4ab8f591c5035c1942377c63f4ba8704b2184c95c1eceed36"
+      "entryPrice": 109.47,
+      "simulatedEntryPrice": 110.01735,
+      "pickedAt": "2026-12-01T21:05:59.025Z",
+      "pickHash": "b187c8bc03130c342f6cef1c76a4cdcb388a280a20c597384f4d42579c347551"
     },
     {
       "symbol": "MMM",
       "name": "3M Company",
-      "price": 190.005,
+      "price": 190.84,
       "change": 0,
       "changePercent": 0,
       "rating": "BUY",
@@ -620,27 +779,27 @@
       "algorithm": "CAN SLIM",
       "score": 60,
       "risk": "Medium",
-      "stopLoss": 183.8,
+      "stopLoss": 184.33,
       "indicators": {
         "rsRating": 58,
-        "rsi": 52.553393095365735,
+        "rsi": 52.7272768450125,
         "stage2": true,
-        "volZ": -0.8003194956980405,
-        "atr": 3.103570120675223
+        "volZ": -1.005133194864259,
+        "atr": 3.252984183175223
       },
       "allAlgorithms": [
         "CAN SLIM"
       ],
       "slippageSimulated": true,
-      "entryPrice": 190.005,
-      "simulatedEntryPrice": 190.95502499999998,
-      "pickedAt": "2026-11-30T21:04:36.246Z",
-      "pickHash": "573dfd7e4523bff61446948058273c2b157d879536926a77b1a4e804f287a825"
+      "entryPrice": 190.84,
+      "simulatedEntryPrice": 191.7942,
+      "pickedAt": "2026-12-01T21:05:59.025Z",
+      "pickHash": "931db28e6bcaed642978b326d60bc0d54a223ae76d221f0b1888544864b5b689"
     },
     {
       "symbol": "GE",
       "name": "GE Aerospace",
-      "price": 331.82,
+      "price": 337.06,
       "change": 0,
       "changePercent": 0,
       "rating": "BUY",
@@ -648,190 +807,22 @@
       "algorithm": "CAN SLIM",
       "score": 60,
       "risk": "Medium",
-      "stopLoss": 315.55,
+      "stopLoss": 320.65,
       "indicators": {
-        "rsRating": 52,
-        "rsi": 47.6407924190737,
+        "rsRating": 54,
+        "rsi": 49.47986442450443,
         "stage2": true,
-        "volZ": -1.7204405388176889,
-        "atr": 8.135001046316964
+        "volZ": -1.6238196475462328,
+        "atr": 8.203214372907366
       },
       "allAlgorithms": [
         "CAN SLIM"
       ],
       "slippageSimulated": true,
-      "entryPrice": 331.82,
-      "simulatedEntryPrice": 333.47909999999996,
-      "pickedAt": "2026-11-30T21:04:36.246Z",
-      "pickHash": "e2ef9419f0dd25ad796b6b4a4f924aef3183c7417a1645461be2444bdafeab46"
-    },
-    {
-      "symbol": "D",
-      "name": "Dominion Energy, Inc.",
-      "price": 68.11,
-      "change": 0,
-      "changePercent": 0,
-      "rating": "BUY",
-      "timeframe": "3m",
-      "algorithm": "CAN SLIM",
-      "score": 60,
-      "risk": "Medium",
-      "stopLoss": 66.73,
-      "indicators": {
-        "rsRating": 52,
-        "rsi": 48.686897644445885,
-        "stage2": true,
-        "volZ": -1.1561156761342712,
-        "atr": 0.6907146998814174
-      },
-      "allAlgorithms": [
-        "CAN SLIM"
-      ],
-      "slippageSimulated": true,
-      "entryPrice": 68.11,
-      "simulatedEntryPrice": 68.45054999999999,
-      "pickedAt": "2026-11-30T21:04:36.246Z",
-      "pickHash": "356a9bbf1eb0a6ecad778cde94d2054753909ca64ca04fda9ff73fbe23d270fa"
-    },
-    {
-      "symbol": "PG",
-      "name": "The Procter & Gamble Company",
-      "price": 172.91,
-      "change": 0,
-      "changePercent": 0,
-      "rating": "BUY",
-      "timeframe": "3m",
-      "algorithm": "CAN SLIM",
-      "score": 60,
-      "risk": "Medium",
-      "stopLoss": 168.95,
-      "indicators": {
-        "rsRating": 60,
-        "rsi": 63.002826983427134,
-        "stage2": true,
-        "volZ": -1.5795890723529147,
-        "atr": 1.9785701206752233
-      },
-      "allAlgorithms": [
-        "CAN SLIM"
-      ],
-      "slippageSimulated": true,
-      "entryPrice": 172.91,
-      "simulatedEntryPrice": 173.77454999999998,
-      "pickedAt": "2026-11-30T21:04:36.246Z",
-      "pickHash": "4b2c283b1e513d17ab20b21739ad4462fafe5a71ceed1f5a43515228afffdd30"
-    },
-    {
-      "symbol": "MO",
-      "name": "Altria Group, Inc.",
-      "price": 76.39,
-      "change": 0,
-      "changePercent": 0,
-      "rating": "BUY",
-      "timeframe": "3m",
-      "algorithm": "CAN SLIM",
-      "score": 60,
-      "risk": "Medium",
-      "stopLoss": 73.78,
-      "indicators": {
-        "rsRating": 58,
-        "rsi": 52.384875231830634,
-        "stage2": true,
-        "volZ": -1.777972225000929,
-        "atr": 1.3035714285714286
-      },
-      "allAlgorithms": [
-        "CAN SLIM"
-      ],
-      "slippageSimulated": true,
-      "entryPrice": 76.39,
-      "simulatedEntryPrice": 76.77194999999999,
-      "pickedAt": "2026-11-30T21:04:36.246Z",
-      "pickHash": "0b640fdbc8689e78d5268eb78d03c0e1f6c9d121867ecbacd3e35b69cf1d4b47"
-    },
-    {
-      "symbol": "APA",
-      "name": "APA Corporation",
-      "price": 46.77,
-      "change": 0,
-      "changePercent": 0,
-      "rating": "BUY",
-      "timeframe": "3m",
-      "algorithm": "CAN SLIM",
-      "score": 60,
-      "risk": "Medium",
-      "stopLoss": 44.47,
-      "indicators": {
-        "rsRating": 68,
-        "rsi": 59.40678848271327,
-        "stage2": true,
-        "volZ": -0.8458314619714672,
-        "atr": 1.1485710144042969
-      },
-      "allAlgorithms": [
-        "CAN SLIM"
-      ],
-      "slippageSimulated": true,
-      "entryPrice": 46.77,
-      "simulatedEntryPrice": 47.00385,
-      "pickedAt": "2026-11-30T21:04:36.246Z",
-      "pickHash": "ad9ea9c08dcb2a287d85809250c9ff52cbf6988b7726f3b867664e099f6402a1"
-    },
-    {
-      "symbol": "BAX",
-      "name": "Baxter International Inc.",
-      "price": 26.635,
-      "change": 0,
-      "changePercent": 0,
-      "rating": "BUY",
-      "timeframe": "3m",
-      "algorithm": "CAN SLIM",
-      "score": 60,
-      "risk": "Medium",
-      "stopLoss": 25.33,
-      "indicators": {
-        "rsRating": 64,
-        "rsi": 52.28891583798205,
-        "stage2": true,
-        "volZ": -0.7214637586440593,
-        "atr": 0.6513572420392718
-      },
-      "allAlgorithms": [
-        "CAN SLIM"
-      ],
-      "slippageSimulated": true,
-      "entryPrice": 26.635,
-      "simulatedEntryPrice": 26.768175,
-      "pickedAt": "2026-11-30T21:04:36.246Z",
-      "pickHash": "ed1f4fe9b5fc8bb5ace1a09c38ca76cec6acbf02bffff9479f4688cef42cf3b2"
-    },
-    {
-      "symbol": "VTRS",
-      "name": "Viatris Inc.",
-      "price": 20.24,
-      "change": 0,
-      "changePercent": 0,
-      "rating": "BUY",
-      "timeframe": "3m",
-      "algorithm": "CAN SLIM",
-      "score": 60,
-      "risk": "Medium",
-      "stopLoss": 19.47,
-      "indicators": {
-        "rsRating": 72,
-        "rsi": 45.76271296026897,
-        "stage2": true,
-        "volZ": 1.3213306216660263,
-        "atr": 0.3842855181012835
-      },
-      "allAlgorithms": [
-        "CAN SLIM"
-      ],
-      "slippageSimulated": true,
-      "entryPrice": 20.24,
-      "simulatedEntryPrice": 20.341199999999997,
-      "pickedAt": "2026-11-30T21:04:36.246Z",
-      "pickHash": "f7b1f861098638220559958f30bfc2b145e83a288582eeea43f31dc42a60e59a"
+      "entryPrice": 337.06,
+      "simulatedEntryPrice": 338.7453,
+      "pickedAt": "2026-12-01T21:05:59.025Z",
+      "pickHash": "d1f3c63fb67fa26a3ab8843ad1fbf5597a1bac8b1865b694cf65f9c6c7478bd6"
     }
   ]
 }
