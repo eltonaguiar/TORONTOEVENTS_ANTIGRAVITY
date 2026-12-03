@@ -1,0 +1,434 @@
+{
+  "version": "2.0.0-alpha",
+  "date": "2026-12-03",
+  "timestamp": "2026-12-03T21:05:33.054Z",
+  "regime": {
+    "symbol": "SPY",
+    "price": 739.27,
+    "sma200": 734.4321994018554,
+    "status": "BULLISH",
+    "reason": "Price is above long-term 200-day average"
+  },
+  "metadata": {
+    "engine": "STOCKSUNIFY2-Scientific",
+    "system": "linux",
+    "checksPerformed": [
+      "Purging",
+      "Slippage-Stress",
+      "Regime-Detection",
+      "Runner-Up-Verification"
+    ],
+    "runSource": "GitHub Actions",
+    "runStatus": "Success",
+    "durationMs": 20326,
+    "jobId": "47202654707"
+  },
+  "picks": [
+    {
+      "symbol": "MSFT",
+      "name": "Microsoft Corporation",
+      "score": 100,
+      "rating": "STRONG BUY",
+      "algorithm": "Value Sleeper",
+      "timeframe": "7d",
+      "risk": "Medium",
+      "metrics": {
+        "rsi": 19.941958597001232,
+        "sma200": 446.86104888916014,
+        "regime": "Bullish"
+      },
+      "v2_hash": "rar-v2.0.0-alpha",
+      "pickedAt": "2026-12-03T21:05:33.054Z",
+      "audit_id": "v2-MSFT-1796331933054"
+    },
+    {
+      "symbol": "COST",
+      "name": "Costco Wholesale Corporation",
+      "score": 100,
+      "rating": "STRONG BUY",
+      "algorithm": "Alpha Predator",
+      "timeframe": "1m",
+      "risk": "Low",
+      "metrics": {
+        "ulcerIndex": 1.4604333844330293,
+        "totalReturn": 21.374586545968054,
+        "ytdReturn": 28.175541252194265,
+        "martinRatio": 14.635783305012652
+      },
+      "v2_hash": "vam-v2.0.0-alpha",
+      "pickedAt": "2026-12-03T21:05:33.054Z",
+      "audit_id": "v2-COST-1796331933054"
+    },
+    {
+      "symbol": "LLY",
+      "name": "Eli Lilly and Company",
+      "score": 100,
+      "rating": "STRONG BUY",
+      "algorithm": "Alpha Predator",
+      "timeframe": "1m",
+      "risk": "Low",
+      "metrics": {
+        "ulcerIndex": 2.3441868314184786,
+        "totalReturn": 23.849065004452363,
+        "ytdReturn": 28.737181944720803,
+        "martinRatio": 10.173704879154696
+      },
+      "v2_hash": "vam-v2.0.0-alpha",
+      "pickedAt": "2026-12-03T21:05:33.054Z",
+      "audit_id": "v2-LLY-1796331933054"
+    },
+    {
+      "symbol": "PG",
+      "name": "The Procter & Gamble Company",
+      "score": 100,
+      "rating": "STRONG BUY",
+      "algorithm": "Alpha Predator",
+      "timeframe": "1m",
+      "risk": "Low",
+      "metrics": {
+        "ulcerIndex": 1.520726070390203,
+        "totalReturn": 22.50122298707682,
+        "ytdReturn": 23.520705475009592,
+        "martinRatio": 14.796368277755132
+      },
+      "v2_hash": "vam-v2.0.0-alpha",
+      "pickedAt": "2026-12-03T21:05:33.054Z",
+      "audit_id": "v2-PG-1796331933054"
+    },
+    {
+      "symbol": "LIN",
+      "name": "Linde plc",
+      "score": 100,
+      "rating": "STRONG BUY",
+      "algorithm": "Alpha Predator",
+      "timeframe": "1m",
+      "risk": "Low",
+      "metrics": {
+        "ulcerIndex": 1.1821940312620292,
+        "totalReturn": 14.410122088824515,
+        "ytdReturn": 23.078002849853025,
+        "martinRatio": 12.189303707988831
+      },
+      "v2_hash": "vam-v2.0.0-alpha",
+      "pickedAt": "2026-12-03T21:05:33.054Z",
+      "audit_id": "v2-LIN-1796331933054"
+    },
+    {
+      "symbol": "WMT",
+      "name": "Walmart Inc.",
+      "score": 98,
+      "rating": "STRONG BUY",
+      "algorithm": "Alpha Predator",
+      "timeframe": "1m",
+      "risk": "Low",
+      "metrics": {
+        "ulcerIndex": 2.302776552756911,
+        "totalReturn": 19.209302939773828,
+        "ytdReturn": 11.777223849043006,
+        "martinRatio": 8.341800647907512
+      },
+      "v2_hash": "vam-v2.0.0-alpha",
+      "pickedAt": "2026-12-03T21:05:33.054Z",
+      "audit_id": "v2-WMT-1796331933054"
+    },
+    {
+      "symbol": "HON",
+      "name": "Honeywell International Inc.",
+      "score": 96,
+      "rating": "STRONG BUY",
+      "algorithm": "Alpha Predator",
+      "timeframe": "1m",
+      "risk": "Low",
+      "metrics": {
+        "ulcerIndex": 2.12387703966374,
+        "totalReturn": 17.38055623563592,
+        "ytdReturn": 15.522064241335212,
+        "martinRatio": 8.183409826016891
+      },
+      "v2_hash": "vam-v2.0.0-alpha",
+      "pickedAt": "2026-12-03T21:05:33.054Z",
+      "audit_id": "v2-HON-1796331933054"
+    },
+    {
+      "symbol": "MA",
+      "name": "Mastercard Incorporated",
+      "score": 92,
+      "rating": "STRONG BUY",
+      "algorithm": "Alpha Predator",
+      "timeframe": "1m",
+      "risk": "Low",
+      "metrics": {
+        "ulcerIndex": 2.439516691140292,
+        "totalReturn": 17.935158526018828,
+        "ytdReturn": 18.404275072992245,
+        "martinRatio": 7.351931057145372
+      },
+      "v2_hash": "vam-v2.0.0-alpha",
+      "pickedAt": "2026-12-03T21:05:33.054Z",
+      "audit_id": "v2-MA-1796331933054"
+    },
+    {
+      "symbol": "SNOW",
+      "name": "Snowflake Inc.",
+      "score": 90,
+      "rating": "STRONG BUY",
+      "algorithm": "Composite Rating",
+      "timeframe": "7d",
+      "risk": "Medium",
+      "metrics": {
+        "volumeZScore": 2.98,
+        "rsi": 43.99138046075426,
+        "rsiZScore": -0.07,
+        "breakout": false,
+        "sma20": 281.9720031738281
+      },
+      "v2_hash": "if-v2.0.0-alpha",
+      "pickedAt": "2026-12-03T21:05:33.054Z",
+      "audit_id": "v2-SNOW-1796331933054"
+    },
+    {
+      "symbol": "BB",
+      "name": "BlackBerry Limited",
+      "score": 88,
+      "rating": "STRONG BUY",
+      "algorithm": "Alpha Predator",
+      "timeframe": "1m",
+      "risk": "Low",
+      "metrics": {
+        "ulcerIndex": 8.159510251505825,
+        "totalReturn": 43.76657897669227,
+        "ytdReturn": 185.26316147431777,
+        "martinRatio": 5.363873275190165
+      },
+      "v2_hash": "vam-v2.0.0-alpha",
+      "pickedAt": "2026-12-03T21:05:33.054Z",
+      "audit_id": "v2-BB-1796331933054"
+    },
+    {
+      "symbol": "V",
+      "name": "Visa Inc.",
+      "score": 85,
+      "rating": "STRONG BUY",
+      "algorithm": "Alpha Predator",
+      "timeframe": "1m",
+      "risk": "Low",
+      "metrics": {
+        "ulcerIndex": 2.8037665186138385,
+        "totalReturn": 17.137335587073828,
+        "ytdReturn": 24.145689898680196,
+        "martinRatio": 6.1122548804621575
+      },
+      "v2_hash": "vam-v2.0.0-alpha",
+      "pickedAt": "2026-12-03T21:05:33.054Z",
+      "audit_id": "v2-V-1796331933054"
+    },
+    {
+      "symbol": "ABBV",
+      "name": "AbbVie Inc.",
+      "score": 84,
+      "rating": "BUY",
+      "algorithm": "Alpha Predator",
+      "timeframe": "1m",
+      "risk": "Low",
+      "metrics": {
+        "ulcerIndex": 1.7290257804889404,
+        "totalReturn": 11.992156862745091,
+        "ytdReturn": 24.53883521891714,
+        "martinRatio": 6.935788348600507
+      },
+      "v2_hash": "vam-v2.0.0-alpha",
+      "pickedAt": "2026-12-03T21:05:33.054Z",
+      "audit_id": "v2-ABBV-1796331933054"
+    },
+    {
+      "symbol": "LOW",
+      "name": "Lowe's Companies, Inc.",
+      "score": 84,
+      "rating": "BUY",
+      "algorithm": "Alpha Predator",
+      "timeframe": "1m",
+      "risk": "Low",
+      "metrics": {
+        "ulcerIndex": 3.8001206150287374,
+        "totalReturn": 21.10483973497721,
+        "ytdReturn": -3.568390542925251,
+        "martinRatio": 5.553728913632814
+      },
+      "v2_hash": "vam-v2.0.0-alpha",
+      "pickedAt": "2026-12-03T21:05:33.054Z",
+      "audit_id": "v2-LOW-1796331933054"
+    },
+    {
+      "symbol": "TMO",
+      "name": "Thermo Fisher Scientific Inc.",
+      "score": 80,
+      "rating": "BUY",
+      "algorithm": "Alpha Predator",
+      "timeframe": "1m",
+      "risk": "Low",
+      "metrics": {
+        "ulcerIndex": 2.8344381024962773,
+        "totalReturn": 15.187839191718771,
+        "ytdReturn": 17.262153980290247,
+        "martinRatio": 5.358324522360501
+      },
+      "v2_hash": "vam-v2.0.0-alpha",
+      "pickedAt": "2026-12-03T21:05:33.054Z",
+      "audit_id": "v2-TMO-1796331933054"
+    },
+    {
+      "symbol": "JNJ",
+      "name": "Johnson & Johnson",
+      "score": 79,
+      "rating": "BUY",
+      "algorithm": "Value Sleeper",
+      "timeframe": "7d",
+      "risk": "Medium",
+      "metrics": {
+        "rsi": 30.67954040816477,
+        "sma200": 251.97950004577638,
+        "regime": "Bullish"
+      },
+      "v2_hash": "rar-v2.0.0-alpha",
+      "pickedAt": "2026-12-03T21:05:33.054Z",
+      "audit_id": "v2-JNJ-1796331933054"
+    },
+    {
+      "symbol": "DHR",
+      "name": "Danaher Corporation",
+      "score": 76,
+      "rating": "BUY",
+      "algorithm": "Alpha Predator",
+      "timeframe": "1m",
+      "risk": "Low",
+      "metrics": {
+        "ulcerIndex": 2.8979824890249613,
+        "totalReturn": 13.873236617989404,
+        "ytdReturn": -0.8897543189195636,
+        "martinRatio": 4.787205123056873
+      },
+      "v2_hash": "vam-v2.0.0-alpha",
+      "pickedAt": "2026-12-03T21:05:33.054Z",
+      "audit_id": "v2-DHR-1796331933054"
+    },
+    {
+      "symbol": "LOW",
+      "name": "Lowe's Companies, Inc.",
+      "score": 74,
+      "rating": "BUY",
+      "algorithm": "Technical Momentum",
+      "timeframe": "1m",
+      "risk": "Medium",
+      "metrics": {
+        "trendStrength": 0.14138110552182548,
+        "avgVolatilty": 0.011032446370870516,
+        "signalDensity": 33.610237969662734
+      },
+      "v2_hash": "at-v2.0.0-alpha",
+      "pickedAt": "2026-12-03T21:05:33.054Z",
+      "audit_id": "v2-LOW-1796331933054"
+    },
+    {
+      "symbol": "XOM",
+      "name": "ExxonMobil Holdings Corporation",
+      "score": 73,
+      "rating": "BUY",
+      "algorithm": "Value Sleeper",
+      "timeframe": "7d",
+      "risk": "Medium",
+      "metrics": {
+        "rsi": 33.46428543602855,
+        "sma200": 157.23664993286133,
+        "regime": "Bullish"
+      },
+      "v2_hash": "rar-v2.0.0-alpha",
+      "pickedAt": "2026-12-03T21:05:33.054Z",
+      "audit_id": "v2-XOM-1796331933054"
+    },
+    {
+      "symbol": "TGT",
+      "name": "Target Corporation",
+      "score": 72,
+      "rating": "BUY",
+      "algorithm": "Alpha Predator",
+      "timeframe": "1m",
+      "risk": "Low",
+      "metrics": {
+        "ulcerIndex": 3.07535511970821,
+        "totalReturn": 12.964749776134846,
+        "ytdReturn": 75.02735674162994,
+        "martinRatio": 4.215691935234115
+      },
+      "v2_hash": "vam-v2.0.0-alpha",
+      "pickedAt": "2026-12-03T21:05:33.054Z",
+      "audit_id": "v2-TGT-1796331933054"
+    },
+    {
+      "symbol": "HD",
+      "name": "The Home Depot, Inc.",
+      "score": 71,
+      "rating": "BUY",
+      "algorithm": "Alpha Predator",
+      "timeframe": "1m",
+      "risk": "Low",
+      "metrics": {
+        "ulcerIndex": 4.1633778698388335,
+        "totalReturn": 16.03912367660493,
+        "ytdReturn": 2.57359102633909,
+        "martinRatio": 3.8524304490348396
+      },
+      "v2_hash": "vam-v2.0.0-alpha",
+      "pickedAt": "2026-12-03T21:05:33.054Z",
+      "audit_id": "v2-HD-1796331933054"
+    }
+  ],
+  "runnerUps": {
+    "Regime-Aware Reversion (V2)": {
+      "symbol": "XELA",
+      "name": "Exela Technologies, Inc.",
+      "score": 100,
+      "rating": "STRONG BUY",
+      "algorithm": "Value Sleeper",
+      "timeframe": "7d",
+      "risk": "Medium",
+      "metrics": {
+        "rsi": 0,
+        "sma200": 0.015265250088705216,
+        "regime": "Bullish"
+      },
+      "v2_hash": "rar-v2.0.0-alpha"
+    },
+    "Institutional Footprint (V2)": {
+      "symbol": "GOOGL",
+      "name": "Alphabet Inc.",
+      "score": 85,
+      "rating": "BUY",
+      "algorithm": "Composite Rating",
+      "timeframe": "7d",
+      "risk": "Medium",
+      "metrics": {
+        "volumeZScore": -1.39,
+        "rsi": 46.470042310360846,
+        "rsiZScore": 0.39,
+        "breakout": false,
+        "sma20": 285.14000244140624
+      },
+      "v2_hash": "if-v2.0.0-alpha"
+    },
+    "Scientific CAN SLIM (V2)": {
+      "symbol": "NVDA",
+      "name": "NVIDIA Corporation",
+      "score": 70,
+      "rating": "BUY",
+      "algorithm": "CAN SLIM",
+      "timeframe": "1y",
+      "risk": "Medium",
+      "metrics": {
+        "yearlyReturn": 4.012817415552501,
+        "sma200": 202.02035034179687,
+        "adjustedReturn": 399.7817415552501
+      },
+      "v2_hash": "scs-v2.0.0-alpha"
+    }
+  }
+}
