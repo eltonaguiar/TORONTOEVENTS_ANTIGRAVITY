@@ -1,3 +1,6 @@
+> **Keys redacted 2026-12-05.** This document used to list live
+> provider credentials. Read them from the server `.env` instead.
+
 # Stock API Keys Found & Integrated
 
 **Date:** January 27, 2026  
@@ -7,56 +10,56 @@
 
 ### Active & Integrated
 
-1. **Polygon.io** - `2xiTaFKgrJA8eGyxd_tF5GTu3OTXMUWC`
+1. **Polygon.io** - `<REDACTED>`
    - Real-time and historical market data
    - Rate limit: 5 calls/min, 200 calls/day
    - Status: ✅ Active
 
-2. **Finnhub** - `cvstlkhr01qhup0t0j7gcvstlkhr01qhup0t0j80`
+2. **Finnhub** - `<REDACTED>`
    - Real-time stock data, news, and fundamentals
    - Rate limit: 60 calls/min, 500 calls/day
    - Status: ✅ Active
 
-3. **Tiingo** - `2247aa4e93338de698597f58f44136f08e17694d`
+3. **Tiingo** - `<REDACTED>`
    - Financial data API
    - Rate limit: 5 calls/min, 500 calls/day
    - Status: ✅ Active (backup)
 
-4. **Marketstack** - `f4a2dd73fbd3cbb068a7dc56b6192cfc`
+4. **Marketstack** - `<REDACTED>`
    - Market data API
    - Rate limit: 5 calls/min, 1000 calls/day
    - Status: ✅ Active (backup)
 
 ### Backup Keys (Marked Inactive)
 
-5. **Alpha Vantage (Primary)** - `1618K3H5MFCONH92`
+5. **Alpha Vantage (Primary)** - `<REDACTED>`
    - Status: ⚠️ Marked as inactive
    - Rate limit: 5 calls/min, 500 calls/day
 
-6. **Alpha Vantage (Failover)** - `OJUUINBH3E50UGWO`
+6. **Alpha Vantage (Failover)** - `<REDACTED>`
    - Status: ⚠️ Marked as inactive
    - Rate limit: 5 calls/min, 500 calls/day
 
-7. **Alpha Vantage (Alt)** - `5RD6VT5ZEGO6HA8P`
+7. **Alpha Vantage (Alt)** - `<REDACTED>`
    - From MyPredictor project
    - Status: ⚠️ Unknown
 
 ### Trading APIs
 
 8. **Alpaca Markets**
-   - API Key: `PKNMXSCXURUCGRHDY6C3`
-   - Secret Key: `2l6gkJA7j4biMNK4tU70c055mBb5qkGeD6q7IVFz`
+   - API Key: `<REDACTED>`
+   - Secret Key: `<REDACTED>`
    - Paper Trading: Enabled
    - Rate limit: 200 calls/min, 5000 calls/day
    - Status: ✅ Active (for trading, not data fetching)
 
 ### Other APIs
 
-9. **RapidAPI** - `b1ee5c7d46msh15d35e04e051ad2p1b5e14jsncfbcbb51b443`
+9. **RapidAPI** - `<REDACTED>`
    - Gateway to multiple APIs
    - Status: ✅ Available
 
-10. **Nasdaq Data Link** - `GCRzsLSfx9DmxyCbM6u3`
+10. **Nasdaq Data Link** - `<REDACTED>`
     - Status: ✅ Available
 
 ## 🔄 Integration Status

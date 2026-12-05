@@ -1,3 +1,6 @@
+> **Keys redacted 2026-12-05.** This document used to list live
+> provider credentials. Read them from the server `.env` instead.
+
 # API Keys Integration Status ✅
 
 **Date:** January 27, 2026  
@@ -46,7 +49,7 @@ All stock API keys from your existing projects have been successfully retrieved 
    - Updated to use enhanced fetcher
    - Automatic API fallback on failures
 
-4. **`STOCK_API_KEYS_FOUND.md`**
+4. **`<REDACTED>.md`**
    - Documentation of all discovered keys
 
 ## 🔄 How It Works
@@ -112,25 +115,25 @@ Try Tiingo → ...
 ### Active Keys (Ready to Use)
 
 ```typescript
-POLYGON: '2xiTaFKgrJA8eGyxd_tF5GTu3OTXMUWC'
-FINNHUB: 'cvstlkhr01qhup0t0j7gcvstlkhr01qhup0t0j80'
-TIINGO: '2247aa4e93338de698597f58f44136f08e17694d'
-MARKETSTACK: 'f4a2dd73fbd3cbb068a7dc56b6192cfc'
+POLYGON: '<REDACTED>'
+FINNHUB: '<REDACTED>'
+TIINGO: '<REDACTED>'
+MARKETSTACK: '<REDACTED>'
 ```
 
 ### Backup Keys (Available but Inactive)
 
 ```typescript
-ALPHA_VANTAGE: '1618K3H5MFCONH92'
-ALPHA_VANTAGE_FAILOVER: 'OJUUINBH3E50UGWO'
-ALPHA_VANTAGE_ALT: '5RD6VT5ZEGO6HA8P'
+ALPHA_VANTAGE: '<REDACTED>'
+<REDACTED>: '<REDACTED>'
+<REDACTED>: '<REDACTED>'
 ```
 
 ### Trading APIs (Not Used for Data Fetching)
 
 ```typescript
-ALPACA_API_KEY: 'PKNMXSCXURUCGRHDY6C3'
-ALPACA_SECRET_KEY: '2l6gkJA7j4biMNK4tU70c055mBb5qkGeD6q7IVFz'
+ALPACA_API_KEY: '<REDACTED>'
+<REDACTED>: '<REDACTED>'
 ```
 
 ## 🎯 Next Steps

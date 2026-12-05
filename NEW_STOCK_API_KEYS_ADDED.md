@@ -1,3 +1,6 @@
+> **Keys redacted 2026-12-05.** This document used to list live
+> provider credentials. Read them from the server `.env` instead.
+
 # New Stock API Keys Added ✅
 
 **Date:** January 27, 2026  
@@ -6,12 +9,12 @@
 ## 🔑 New API Keys Found
 
 ### 1. Alpha Vantage (New Key) ✅
-**Key:** `6XN7LYXEYUOIAM7M`  
-**Status:** ✅ Added as `ALPHA_VANTAGE_NEW`  
+**Key:** `<REDACTED>`  
+**Status:** ✅ Added as `<REDACTED>`  
 **Usage:** Additional failover key for Alpha Vantage API
 
 ### 2. Twelve Data (NEW SERVICE) ✅
-**Key:** `43e686519f7b4155a4a90eaae82fb63a`  
+**Key:** `<REDACTED>`  
 **Status:** ✅ **FULLY INTEGRATED**  
 **Rate Limits:** 8 calls/min, 800 calls/day (free tier)  
 **Features:**
@@ -21,7 +24,7 @@
 - Good free tier limits
 
 ### 3. Finnhub (New Key) ✅
-**Key:** `cvrl241r01qnpem84d0gcvrl241r01qnpem84d10`  
+**Key:** `<REDACTED>`  
 **Status:** ✅ Added as `FINNHUB_NEW`  
 **Usage:** Failover key for Finnhub API
 
@@ -55,28 +58,28 @@ Added complete support for Twelve Data API:
 ### Alpha Vantage Keys
 
 Now have **4 Alpha Vantage keys** for maximum reliability:
-1. `1618K3H5MFCONH92` (original)
-2. `OJUUINBH3E50UGWO` (failover)
-3. `5RD6VT5ZEGO6HA8P` (alt)
-4. `6XN7LYXEYUOIAM7M` ⭐ NEW
+1. `<REDACTED>` (original)
+2. `<REDACTED>` (failover)
+3. `<REDACTED>` (alt)
+4. `<REDACTED>` ⭐ NEW
 
 ### Finnhub Keys
 
 Now have **2 Finnhub keys**:
-1. `cvstlkhr01qhup0t0j7gcvstlkhr01qhup0t0j80` (original)
-2. `cvrl241r01qnpem84d0gcvrl241r01qnpem84d10` ⭐ NEW
+1. `<REDACTED>` (original)
+2. `<REDACTED>` ⭐ NEW
 
 ## 📁 Files Updated
 
 1. **`scripts/lib/stock-api-keys.ts`**
    - Added `TWELVE_DATA` key
-   - Added `ALPHA_VANTAGE_NEW` key
+   - Added `<REDACTED>` key
    - Added `FINNHUB_NEW` key
    - Updated API priority to include Twelve Data
    - Added rate limits for Twelve Data
 
 2. **`scripts/lib/stock-data-fetcher-enhanced.ts`**
-   - Added `fetchFromTwelveData()` function
+   - Added `<REDACTED>()` function
    - Integrated Twelve Data into main fetch flow
    - Updated Finnhub to try new key on failure
    - Updated priority order

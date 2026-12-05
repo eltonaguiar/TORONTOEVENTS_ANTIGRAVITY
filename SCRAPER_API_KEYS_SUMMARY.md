@@ -16,7 +16,7 @@ The TikTok scraper repository (`https://github.com/eltonaguiar/TikTokComment_Loc
 ## 🔑 Scraper-Related API Keys Found
 
 ### 1. RapidAPI Key ✅
-**Key:** `b1ee5c7d46msh15d35e04e051ad2p1b5e14jsncfbcbb51b443`  
+**Key:** `<REDACTED>`  
 **Source:** `StockSpikeReplicator/test.py`  
 **Status:** ✅ Already integrated in `stock-api-keys.ts`
 
@@ -36,7 +36,7 @@ The TikTok scraper repository (`https://github.com/eltonaguiar/TikTokComment_Loc
 - Social media scrapers
 
 ### 2. Google Custom Search API ✅
-**Key:** `AIzaSyB3jhUkndfV6_c99tCh_h0byKpTjTh3ETU`  
+**Key:** `<REDACTED>`  
 **CSE ID:** `d0432542ea931417b`  
 **Source:** `StockSpikeReplicator/test.py`  
 **Status:** ✅ Added to `stock-api-keys.ts`
@@ -81,7 +81,7 @@ The TikTok scraper repository (`https://github.com/eltonaguiar/TikTokComment_Loc
 ## 🔗 Related Files
 
 - `scripts/lib/stock-api-keys.ts` - Contains all API keys
-- `scripts/lib/stock-data-fetcher-enhanced.ts` - Uses API keys for stock data
+- `scripts/lib/<REDACTED>.ts` - Uses API keys for stock data
 - `src/lib/scraper/` - Web scraping implementations (Puppeteer-based)
 
 ## 📝 Notes
